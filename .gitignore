@@ -1,3 +1,9 @@
+# Mine
+runs/
+/results/
+/results_*/
+*:Zone.Identifier
+*.pot
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
